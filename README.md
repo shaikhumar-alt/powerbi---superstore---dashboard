@@ -47,9 +47,11 @@ The dashboard helps users explore business performance, identify sales trends, a
 📸 Dashboard Preview
 
 Sales Dashboard
-
+![Sales Dashboard](power%20bi%20dashboard%20superstore%20sales.png)
 Sales Forecast Dashboard
+png)
 
+![Sales Forecast](powerbi%20superstore%20forecast.png)
 📁 Project Files
 
 File	Description
